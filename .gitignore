@@ -1,0 +1,11 @@
+myenv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+map_app/build/
+map_app/.dart_tool/
+map_app/.idea/
+map_app/.metadata
+map_app/.flutter-plugins
+map_app/.flutter-plugins-dependencies
