@@ -5,9 +5,7 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:http/http.dart' as http;
 import 'package:latlong2/latlong.dart';
 
-const String apiBaseUrl =
-    'https://daughters-tones-achieved-jurisdiction.trycloudflare.com';
-
+const String apiBaseUrl = 'https://zainabsmartplaces.pythonanywhere.com';
 const Color primaryColor = Color(0xff111827);
 const Color accentColor = Color(0xffC98282);
 const Color lightColor = Color(0xffFAF5F5);
